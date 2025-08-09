@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>capyfarm</title>
+  <style>
+    
+    @import url('https://fonts.googleapis.com/css2?family=Jersey+20&display=swap');
+    body {
+      font-family:  "Jersey 20", sans-serif;
+      background: linear-gradient(135deg, #ffe6f7, #ccf2ff);
+      color: #000080;
+      padding: 20px;
+      width: 300px;
+      box-shadow: 0 0 20px #ffb6c1;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 28px;
+      margin: 10px 0;
+      color: #ff1493;
+      text-shadow: 1px 1px #fff;
+    }
+
+    h2 {
+      font-size: 18px;
+      margin-top: 20px;
+      color: #0000cd;
+      background: #e0ffff;
+      padding: 5px;
+      border: 2px dashed #00ced1;
+    }
+
+    p {
+      font-size: 16px;
+      margin: 10px 0;
+    }
+
+    label {
+      display: block;
+      margin-top: 12px;
+      font-size: 16px;
+      background: #ffffe0;
+      padding: 6px;
+      border: 1px solid #daa520;
+    }
+
+    input[type="checkbox"] {
+      transform: scale(1.2);
+      margin-right: 8px;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 6px 12px;
+      background: linear-gradient(to right, #ff69b4, #ffb6c1);
+      border: 2px solid #ff1493;
+      font-size: 16px;
+      color: #fff;
+      text-shadow: 1px 1px #c71585;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: linear-gradient(to right, #ffb6c1, #ff69b4);
+    }
+  </style>
+</head>
+<body>
+  <h1>₍ᐢ-(ｪ)-ᐢ₎</h1>
+  <h2>capyfarm stats</h2>
+  <p>captchas encountered: <span id="captchaCount">0</span></p>
+  <p>site blocks encountered: <span id="blockedCount">0</span></p>
+
+  <h2>capyfarm controls</h2>
+  <label><input type="checkbox" id="toggleRequestAltering"> captcha farming</label>
+  <label><input type="checkbox" id="toggleRequestBlocking"> (experimental) ad blocking</label>
+  
+  <button id="reset">reset counts</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>
